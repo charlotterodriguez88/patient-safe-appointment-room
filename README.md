@@ -58,3 +58,7 @@ The section above covers the happy path. For production, use this checklist. The
 **Patient Safe Appointment Room: Storage**
 - **Patient Safe Appointment Room:** Create the bucket with the correct ACL/region first (`POST /v1/storage/bucket/create`); configure CORS for browser uploads (`POST /v1/storage/bucket/set_cors`).
 - **Patient Safe Appointment Room:** Presigned URLs expire, so set the shortest lifetime that still works. Persistent objects bill by GB·month; add a TTL/lifecycle so unused blobs get cleaned up.
+
+## Further reading
+
+- [FastAPI Support Audio Room Provisioning with Scoped Tokens (Before Huddle Fan-Out)](docs/fastapi-support-audio-room-provisioning-with-scop-1aodde.md)
